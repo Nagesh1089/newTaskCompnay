@@ -1,0 +1,18 @@
+
+[
+  {"id":1,"title":"Blinding Lights","artist":"The Weeknd","genre":"Pop","duration":200},
+  {"id":2,"title":"Levitating","artist":"Dua Lipa","genre":"Pop","duration":203},
+  {"id":3,"title":"Starboy","artist":"The Weeknd","genre":"R&B","duration":230},
+  {"id":4,"title":"Believer","artist":"Imagine Dragons","genre":"Rock","duration":204},
+  {"id":5,"title":"Perfect","artist":"Ed Sheeran","genre":"Romance","duration":263},
+  {"id":6,"title":"Stay","artist":"Justin Bieber","genre":"Pop","duration":141},
+  {"id":7,"title":"Happier","artist":"Marshmello","genre":"EDM","duration":214},
+  {"id":8,"title":"Faded","artist":"Alan Walker","genre":"EDM","duration":212},
+  {"id":9,"title":"Counting Stars","artist":"OneRepublic","genre":"Pop Rock","duration":257},
+  {"id":10,"title":"Night Changes","artist":"One Direction","genre":"Pop","duration":226},
+  {"id":11,"title":"Heat Waves","artist":"Glass Animals","genre":"Indie","duration":238},
+  {"id":12,"title":"Industry Baby","artist":"Lil Nas X","genre":"Hip Hop","duration":212},
+  {"id":13,"title":"Save Your Tears","artist":"The Weeknd","genre":"Pop","duration":215},
+  {"id":14,"title":"Shape of You","artist":"Ed Sheeran","genre":"Pop","duration":234},
+  {"id":15,"title":"Thunder","artist":"Imagine Dragons","genre":"Rock","duration":187}
+]
